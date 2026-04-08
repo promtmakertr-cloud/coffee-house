@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F3E9DC;
+            color: #4B2E2B;
+        }
+        header {
+            background-color: #7B4A32;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            color: #F3E9DC;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #9E6B49;
+        }
+        nav a {
+            color: #F3E9DC;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #835B42;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .about, .menu, .contact {
+            margin-bottom: 40px;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #D3B8AE;
+            padding: 10px 0;
+        }
+        footer {
+            background-color: #7B4A32;
+            color: #F3E9DC;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        @media (max-width: 768px) {
+            .menu-item {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Coffee House</h1>
+    </header>
+    <nav>
+        <a href="#about">Hakkımızda</a>
+        <a href="#menu">Menü</a>
+        <a href="#contact">İletişim</a>
+    </nav>
+    <div class="container">
+        <section id="about" class="about">
+            <h2 class="section-title">Hakkımızda</h2>
+            <p>Coffee House, sıcacık atmosferi ve nefis kahve seçenekleriyle sizlere eşsiz bir deneyim sunar. Her gün taze ve kaliteli ürünlerle hizmet vermekteyiz.</p>
+        </section>
+        <section id="menu" class="menu">
+            <h2 class="section-title">Menü</h2>
+            <div class="menu-item">
+                <span>Espresso</span>
+                <span>25 TL</span>
+            </div>
+            <div class="menu-item">
+                <span>Cappuccino</span>
+                <span>30 TL</span>
+            </div>
+            <div class="menu-item">
+                <span>Latte</span>
+                <span>30 TL</span>
+            </div>
+            <div class="menu-item">
+                <span>Americano</span>
+                <span>28 TL</span>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <h2 class="section-title">İletişim</h2>
+            <p>Adres: Kahve Sokak No:5, Kadıköy, İstanbul</p>
+            <p>Telefon: +90 216 123 4567</p>
+            <p>Email: info@coffeehouse.com</p>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2023 Coffee House. Tüm hakları saklıdır.</p>
+    </footer>
+</body>
+</html>
